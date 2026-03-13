@@ -1,0 +1,11 @@
+[project]
+name = "calendar-skill"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "python-dotenv>=1.2.2",
+    "requests>=2.32.5",
+    "tzdata>=2025.3",
+]
